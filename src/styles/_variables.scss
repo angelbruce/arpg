@@ -1,0 +1,28 @@
+// SCSS variables
+$primary-color: #ffcc00;
+$secondary-color: #ff9900;
+$danger-color: #ff0000;
+$success-color: #4CAF50;
+$info-color: #2196F3;
+$warning-color: #ff9800;
+
+$background-dark: #1a1a2e;
+$background-darker: #0f0f1e;
+$text-primary: #ffffff;
+$text-secondary: #cccccc;
+$text-muted: #888888;
+
+$border-color: #444444;
+$border-light: #666666;
+
+// Grid sizes
+$skill-grid-size: 40px;
+$equipment-grid-size: 20px;
+$inventory-grid-size: 20px;
+
+// Z-index layers
+$z-base: 1;
+$z-ui: 100;
+$z-overlay: 200;
+$z-modal: 300;
+$z-tooltip: 400;

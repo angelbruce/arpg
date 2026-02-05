@@ -1,0 +1,115 @@
+/* Global styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background: #0a0a0f;
+  color: #fff;
+  overflow: hidden;
+  user-select: none;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(40, 40, 50, 0.3);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 100, 120, 0.6);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(120, 120, 140, 0.8);
+}
+
+/* Animation classes */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideIn {
+  from { transform: translateY(-20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+@keyframes glow {
+  0% { box-shadow: 0 0 5px rgba(255, 204, 0, 0.5); }
+  50% { box-shadow: 0 0 20px rgba(255, 204, 0, 0.8); }
+  100% { box-shadow: 0 0 5px rgba(255, 204, 0, 0.5); }
+}
+
+.fade-in {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.slide-in {
+  animation: slideIn 0.3s ease-in-out;
+}
+
+.pulse {
+  animation: pulse 0.3s ease-in-out;
+}
+
+.glow {
+  animation: glow 2s infinite;
+}
+
+/* Utility classes */
+.text-center {
+  text-align: center;
+}
+
+.flex {
+  display: flex;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.full-height {
+  height: 100%;
+}
+
+/* Color variables */
+:root {
+  --primary-color: #ffcc00;
+  --secondary-color: #ff9900;
+  --success-color: #4CAF50;
+  --danger-color: #f44336;
+  --info-color: #2196F3;
+  --warning-color: #ff9800;
+  --dark-bg: rgba(20, 20, 30, 0.95);
+  --light-bg: rgba(60, 60, 70, 0.6);
+  --border-color: #444;
+  --text-primary: #fff;
+  --text-secondary: #ccc;
+  --text-muted: #888;
+}

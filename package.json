@@ -1,0 +1,41 @@
+{
+  "name": "dark-rpg-game",
+  "version": "1.0.0",
+  "description": "A Diablo-style RPG game built with Vue.js",
+  "main": "src/main.js",
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "lint": "vue-cli-service lint",
+    "test:unit": "vue-cli-service test:unit",
+    "test:e2e": "vue-cli-service test:e2e",
+    "test": "npm run test:unit && npm run test:e2e"
+  },
+  "dependencies": {
+    "vue": "^3.3.0",
+    "vue-router": "^4.2.0",
+    "pinia": "^2.1.0",
+    "axios": "^1.4.0"
+  },
+  "devDependencies": {
+    "@vue/cli-service": "^5.0.0",
+    "@vue/test-utils": "^2.4.0",
+    "@vue/cli-plugin-router": "^5.0.0",
+    "@vue/cli-plugin-unit-jest": "^5.0.0",
+    "@vue/cli-plugin-e2e-cypress": "^5.0.0",
+    "@babel/core": "^7.22.0",
+    "@babel/preset-env": "^7.22.0",
+    "core-js": "^3.31.0",
+    "jest": "^29.5.0",
+    "cypress": "^12.17.0",
+    "eslint": "^8.44.0",
+    "eslint-plugin-vue": "^9.15.0",
+    "sass": "^1.63.0",
+    "sass-loader": "^13.3.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
